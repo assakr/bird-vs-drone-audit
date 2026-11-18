@@ -48,7 +48,7 @@ LCMS-DB is a real-time aerial object detection framework designed to accurately 
 ## Installation
 
 ```bash
-git clone https://github.com/<your-org>/lcms_db.git
+git clone https://github.com/assakr/bird-vs-drone-audit.git
 cd lcms_db
 pip install -r requirements.txt
 ```
