@@ -29,3 +29,15 @@ Thumbs.db
 
 # Backups
 _backup_before_assigner/
+
+# Temporary Ultralytics runs, large validation dumps, training plots, and external dataset files
+runs/detect/
+runs/*/eval_v2_val/per_image.json
+runs/yolo_ablation/*/*.jpg
+runs/yolo_ablation/*/*.png
+runs/video_cv/*/*.jpg
+runs/video_cv/*/*.png
+runs/video_split/*.jpg
+runs/baselines/yolov8s-birdrone/*.jpg
+runs/baselines/yolov8s-birdrone/*.png
+runs/mendeley_origin/*.xlsx

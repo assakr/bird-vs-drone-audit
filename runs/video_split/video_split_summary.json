@@ -1,0 +1,221 @@
+{
+  "fold_counts": [
+    {
+      "0": 122,
+      "1": 533
+    },
+    {
+      "0": 121,
+      "1": 526
+    },
+    {
+      "0": 117,
+      "1": 505
+    }
+  ],
+  "videos": [
+    {
+      "id": "B00",
+      "cls": 0,
+      "desc": "Seagulls/sea (single frame)",
+      "n": 1,
+      "fold": 2
+    },
+    {
+      "id": "B01",
+      "cls": 0,
+      "desc": "Blue fairywren on post",
+      "n": 23,
+      "fold": 1
+    },
+    {
+      "id": "B02",
+      "cls": 0,
+      "desc": "Seagull on roof",
+      "n": 34,
+      "fold": 2
+    },
+    {
+      "id": "B03",
+      "cls": 0,
+      "desc": "Bird on grass",
+      "n": 69,
+      "fold": 0
+    },
+    {
+      "id": "B04",
+      "cls": 0,
+      "desc": "European roller on branch",
+      "n": 21,
+      "fold": 1
+    },
+    {
+      "id": "B05",
+      "cls": 0,
+      "desc": "Duck/goose by reeds",
+      "n": 54,
+      "fold": 1
+    },
+    {
+      "id": "B06",
+      "cls": 0,
+      "desc": "Flying seagulls, blue sky (merged conservatively)",
+      "n": 46,
+      "fold": 2
+    },
+    {
+      "id": "B07",
+      "cls": 0,
+      "desc": "Bird silhouette at sunset over dome",
+      "n": 22,
+      "fold": 0
+    },
+    {
+      "id": "B08",
+      "cls": 0,
+      "desc": "Peacock perched on log",
+      "n": 15,
+      "fold": 1
+    },
+    {
+      "id": "B09",
+      "cls": 0,
+      "desc": "Heron on wooden post",
+      "n": 11,
+      "fold": 0
+    },
+    {
+      "id": "B10",
+      "cls": 0,
+      "desc": "Peacock on pebble beach",
+      "n": 20,
+      "fold": 0
+    },
+    {
+      "id": "B11",
+      "cls": 0,
+      "desc": "Kingfisher on branch",
+      "n": 21,
+      "fold": 2
+    },
+    {
+      "id": "B12",
+      "cls": 0,
+      "desc": "Woodpecker at red feeder",
+      "n": 14,
+      "fold": 2
+    },
+    {
+      "id": "B13",
+      "cls": 0,
+      "desc": "Flock of seagulls, overcast sky",
+      "n": 1,
+      "fold": 2
+    },
+    {
+      "id": "B14",
+      "cls": 0,
+      "desc": "Hummingbird at feeder",
+      "n": 8,
+      "fold": 1
+    },
+    {
+      "id": "D00",
+      "cls": 1,
+      "desc": "Hand catching drone",
+      "n": 111,
+      "fold": 2
+    },
+    {
+      "id": "D01",
+      "cls": 1,
+      "desc": "Drone over green field",
+      "n": 1,
+      "fold": 2
+    },
+    {
+      "id": "D02",
+      "cls": 1,
+      "desc": "Drone against clouds",
+      "n": 57,
+      "fold": 1
+    },
+    {
+      "id": "D03",
+      "cls": 1,
+      "desc": "Drone at sunset",
+      "n": 234,
+      "fold": 0
+    },
+    {
+      "id": "D04",
+      "cls": 1,
+      "desc": "Drone in woods",
+      "n": 231,
+      "fold": 1
+    },
+    {
+      "id": "D05",
+      "cls": 1,
+      "desc": "Drone on dirt field",
+      "n": 95,
+      "fold": 1
+    },
+    {
+      "id": "D06",
+      "cls": 1,
+      "desc": "White drone by palm trees",
+      "n": 166,
+      "fold": 2
+    },
+    {
+      "id": "D07",
+      "cls": 1,
+      "desc": "Drone above woman",
+      "n": 162,
+      "fold": 2
+    },
+    {
+      "id": "D08",
+      "cls": 1,
+      "desc": "Drone on beach/riverbank",
+      "n": 61,
+      "fold": 0
+    },
+    {
+      "id": "D09",
+      "cls": 1,
+      "desc": "Close-up dark drone",
+      "n": 96,
+      "fold": 0
+    },
+    {
+      "id": "D10",
+      "cls": 1,
+      "desc": "Drone in snowy mountains",
+      "n": 143,
+      "fold": 1
+    },
+    {
+      "id": "D11",
+      "cls": 1,
+      "desc": "Distant drone behind bare branches",
+      "n": 29,
+      "fold": 0
+    },
+    {
+      "id": "D12",
+      "cls": 1,
+      "desc": "Drone in green meadow",
+      "n": 65,
+      "fold": 2
+    },
+    {
+      "id": "D13",
+      "cls": 1,
+      "desc": "Indoor blue drone, striped curtain",
+      "n": 113,
+      "fold": 0
+    }
+  ]
+}

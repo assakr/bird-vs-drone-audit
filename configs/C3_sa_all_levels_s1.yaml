@@ -1,0 +1,7 @@
+# Repeat of C3_sa_all_levels with seed 1 (reviewer request: repeated runs of the key ablation and
+# assignment configurations). Only the seed and output folder change.
+_base_: C3_sa_all_levels.yaml
+
+train:
+  seed: 1
+  save_dir: runs/C3_sa_all_levels_s1/

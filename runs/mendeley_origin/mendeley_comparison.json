@@ -1,0 +1,147 @@
+{
+  "mendeley_version": 5,
+  "mendeley_publish_date": "2023-04-13T16:27:54.333Z",
+  "mendeley_doi": {
+    "id": "10.17632/6ghdz52pd7.5",
+    "status": "allocated",
+    "prefix": "10.17632"
+  },
+  "mendeley_n_files": 37569,
+  "versions": [
+    {
+      "version": 5,
+      "available": true,
+      "publish_date": "2023-04-13T16:27:54.333Z"
+    },
+    {
+      "version": 4,
+      "available": true,
+      "publish_date": "2023-04-11T07:32:50.685Z"
+    },
+    {
+      "version": 3,
+      "available": true,
+      "publish_date": "2023-02-20T15:23:44.787Z"
+    },
+    {
+      "version": 2,
+      "available": true,
+      "publish_date": "2023-02-03T13:16:52.113Z"
+    },
+    {
+      "version": 1,
+      "available": true,
+      "publish_date": "2023-02-01T12:34:16.836Z"
+    }
+  ],
+  "comparisons": {
+    "valid/labels/BV": {
+      "local_count": 701,
+      "stats": {
+        "exact_sha256_match": 701
+      }
+    },
+    "valid/labels/DV": {
+      "local_count": 1039,
+      "stats": {
+        "exact_sha256_match": 1039
+      }
+    },
+    "valid/labels": {
+      "local_count": 1740,
+      "hash_checked": 1740,
+      "stats": {
+        "exact_sha256_match": 1740
+      },
+      "diff_examples": []
+    },
+    "valid/images/BV": {
+      "local_count": 701,
+      "stats": {
+        "exact_sha256_match": 701
+      }
+    },
+    "valid/images/DV": {
+      "local_count": 1039,
+      "stats": {
+        "exact_sha256_match": 1039
+      }
+    },
+    "valid/images": {
+      "local_count": 1740,
+      "hash_checked": 1740,
+      "stats": {
+        "exact_sha256_match": 1740
+      },
+      "diff_examples": []
+    },
+    "test/labels": {
+      "local_count": 889,
+      "hash_checked": 889,
+      "stats": {
+        "exact_sha256_match": 889
+      },
+      "diff_examples": []
+    },
+    "test/images": {
+      "local_count": 889,
+      "hash_checked": 889,
+      "stats": {
+        "exact_sha256_match": 889
+      },
+      "diff_examples": []
+    },
+    "train/labels": {
+      "local_count": 18323,
+      "hash_checked": 13973,
+      "stats": {
+        "exact_sha256_match": 13973,
+        "missing_on_mendeley": 4350
+      },
+      "diff_examples": [
+        {
+          "file": "DTR (6083).txt",
+          "reason": "missing_on_mendeley"
+        },
+        {
+          "file": "DTR (6084).txt",
+          "reason": "missing_on_mendeley"
+        },
+        {
+          "file": "DTR (6085).txt",
+          "reason": "missing_on_mendeley"
+        },
+        {
+          "file": "DTR (6086).txt",
+          "reason": "missing_on_mendeley"
+        },
+        {
+          "file": "DTR (6087).txt",
+          "reason": "missing_on_mendeley"
+        }
+      ]
+    },
+    "train/images": {
+      "local_count": 18323,
+      "hash_checked": 18323,
+      "stats": {
+        "exact_sha256_match": 18323
+      },
+      "diff_examples": []
+    }
+  },
+  "direct_download_checks": [
+    {
+      "file": "BV (1).txt",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "mendeley_prefix_counts": {
+    "BT": 722,
+    "BTR": 14778,
+    "BV": 1402,
+    "DT": 1056,
+    "DTR": 17525,
+    "DV": 2078
+  }
+}

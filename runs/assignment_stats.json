@@ -1,0 +1,238 @@
+{
+ "images": 16491,
+ "objects": 53016,
+ "objects_by_class": {
+  "0": 21294,
+  "1": 31722
+ },
+ "rules": {
+  "original": {
+   "P2": {
+    "positives": 52953,
+    "positives_per_object": 0.9988116794929832,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 0.9988116794929832,
+    "positive_share_of_cells_pct": 0.012543063261779152,
+    "neg_per_pos": 7971.534134043397,
+    "per_object_by_class": {
+     "bird": 1.0,
+     "drone": 1.0
+    }
+   },
+   "P3": {
+    "positives": 52927,
+    "positives_per_object": 0.9983212615059605,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 0.9983212615059605,
+    "positive_share_of_cells_pct": 0.05014761839791401,
+    "neg_per_pos": 1993.112645719576,
+    "per_object_by_class": {
+     "bird": 1.0,
+     "drone": 1.0
+    }
+   },
+   "P4": {
+    "positives": 52896,
+    "positives_per_object": 0.9977365323675872,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 0.9977365323675872,
+    "positive_share_of_cells_pct": 0.20047298526468982,
+    "neg_per_pos": 497.82032667876587,
+    "per_object_by_class": {
+     "bird": 1.0,
+     "drone": 1.0
+    }
+   },
+   "P5": {
+    "positives": 52870,
+    "positives_per_object": 0.9972461143805643,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 0.9972461143805643,
+    "positive_share_of_cells_pct": 0.8014977866715178,
+    "neg_per_pos": 123.76640817098544,
+    "per_object_by_class": {
+     "bird": 1.0,
+     "drone": 1.0
+    }
+   },
+   "total": {
+    "positives_per_object": 3.992115587747095,
+    "per_object_by_class": {
+     "bird": 4.0,
+     "drone": 4.0
+    }
+   }
+  },
+  "A7": {
+   "P2": {
+    "positives": 63093,
+    "positives_per_object": 1.1900746944318696,
+    "objects_on_level_pct": 4.843820733363513,
+    "positives_per_object_on_level": 24.56892523364486,
+    "positive_share_of_cells_pct": 0.014944941559032199,
+    "neg_per_pos": 6690.227235984975,
+    "per_object_by_class": {
+     "bird": 0.1655395886165117,
+     "drone": 1.8778135048231512
+    }
+   },
+   "P3": {
+    "positives": 190253,
+    "positives_per_object": 3.588595895578693,
+    "objects_on_level_pct": 15.284065187867814,
+    "positives_per_object_on_level": 23.479328643712204,
+    "positive_share_of_cells_pct": 0.18026215056697592,
+    "neg_per_pos": 553.747625530215,
+    "per_object_by_class": {
+     "bird": 1.7076171691556308,
+     "drone": 4.851238887838093
+    }
+   },
+   "P4": {
+    "positives": 601211,
+    "positives_per_object": 11.340180322921382,
+    "objects_on_level_pct": 47.817639957748604,
+    "positives_per_object_on_level": 23.71547473472447,
+    "positive_share_of_cells_pct": 2.2785572433448547,
+    "neg_per_pos": 42.887420556177446,
+    "per_object_by_class": {
+     "bird": 11.36320090166244,
+     "drone": 11.324727318580166
+    }
+   },
+   "P5": {
+    "positives": 812201,
+    "positives_per_object": 15.319922287611288,
+    "objects_on_level_pct": 67.4456767768221,
+    "positives_per_object_on_level": 22.714461504041168,
+    "positive_share_of_cells_pct": 12.3127918258444,
+    "neg_per_pos": 7.121634915495056,
+    "per_object_by_class": {
+     "bird": 17.27496008265239,
+     "drone": 14.007565727255532
+    }
+   },
+   "total": {
+    "positives_per_object": 31.43877320054323,
+    "per_object_by_class": {
+     "bird": 30.511317742086973,
+     "drone": 32.06134543849694
+    }
+   }
+  },
+  "C3": {
+   "P2": {
+    "positives": 1282047,
+    "positives_per_object": 24.182265731100046,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 24.182265731100046,
+    "positive_share_of_cells_pct": 0.3036805587138439,
+    "neg_per_pos": 328.2933878399154,
+    "per_object_by_class": {
+     "bird": 24.180144641683103,
+     "drone": 24.183689552991616
+    }
+   },
+   "P3": {
+    "positives": 1284791,
+    "positives_per_object": 24.23402369096122,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 24.23402369096122,
+    "positive_share_of_cells_pct": 1.2173221378327572,
+    "neg_per_pos": 81.14752438334328,
+    "per_object_by_class": {
+     "bird": 24.308725462571616,
+     "drone": 24.183878696173004
+    }
+   },
+   "P4": {
+    "positives": 1209085,
+    "positives_per_object": 22.80603968613249,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 22.80603968613249,
+    "positive_share_of_cells_pct": 4.582366897095385,
+    "neg_per_pos": 20.82278334442988,
+    "per_object_by_class": {
+     "bird": 23.869681600450832,
+     "drone": 22.092049681608977
+    }
+   },
+   "P5": {
+    "positives": 1006688,
+    "positives_per_object": 18.988380866153616,
+    "objects_on_level_pct": 100.0,
+    "positives_per_object_on_level": 18.988380866153616,
+    "positive_share_of_cells_pct": 15.261172760899886,
+    "neg_per_pos": 5.552576369242506,
+    "per_object_by_class": {
+     "bird": 20.64384333615103,
+     "drone": 17.877119979824727
+    }
+   },
+   "total": {
+    "positives_per_object": 90.21070997434737,
+    "per_object_by_class": {
+     "bird": 93.00239504085658,
+     "drone": 88.33673791059832
+    }
+   }
+  },
+  "C2": {
+   "P2": {
+    "positives": 2567,
+    "positives_per_object": 0.04841934510336502,
+    "objects_on_level_pct": 4.843820733363513,
+    "positives_per_object_on_level": 0.9996105919003115,
+    "positive_share_of_cells_pct": 0.0006080494663755988,
+    "neg_per_pos": 164459.303856642,
+    "per_object_by_class": {
+     "bird": 0.006903353057199211,
+     "drone": 0.07628774982661875
+    }
+   },
+   "P3": {
+    "positives": 8087,
+    "positives_per_object": 0.15253885619435642,
+    "objects_on_level_pct": 15.284065187867814,
+    "positives_per_object_on_level": 0.9980254226829569,
+    "positive_share_of_cells_pct": 0.007662323388514947,
+    "neg_per_pos": 13049.871769506615,
+    "per_object_by_class": {
+     "bird": 0.0719451488682258,
+     "drone": 0.20663892566672973
+    }
+   },
+   "P4": {
+    "positives": 25292,
+    "positives_per_object": 0.4770635279915497,
+    "objects_on_level_pct": 47.817639957748604,
+    "positives_per_object_on_level": 0.9976726756340972,
+    "positive_share_of_cells_pct": 0.09585531502031411,
+    "neg_per_pos": 1042.2389688439032,
+    "per_object_by_class": {
+     "bird": 0.471963933502395,
+     "drone": 0.48048672845343926
+    }
+   },
+   "P5": {
+    "positives": 35663,
+    "positives_per_object": 0.6726837181228309,
+    "objects_on_level_pct": 67.4456767768221,
+    "positives_per_object_on_level": 0.9973711441116425,
+    "positive_share_of_cells_pct": 0.5406433812382512,
+    "neg_per_pos": 183.96480946639375,
+    "per_object_by_class": {
+     "bird": 0.7623743777589932,
+     "drone": 0.6124771451989156
+    }
+   },
+   "total": {
+    "positives_per_object": 1.350705447412102,
+    "per_object_by_class": {
+     "bird": 1.3131868131868132,
+     "drone": 1.3758905491457034
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# Roboflow "birdrone dataset" v10 (CC BY 4.0) - in-domain upper-bound training split.
+# Note: train has 982 images (398 unique source stems: 58 bird imgs from 29 photos,
+# 920 drone imgs from 369 frames). valid has 2773 images (336 bird, 2437 drone).
+train: "D:/PROGRAMMING/dr shimaa/birdrone dataset.v10i.yolov8/train/images"
+val:   "D:/PROGRAMMING/dr shimaa/birdrone dataset.v10i.yolov8/valid/images"
+nc: 2
+names:
+  0: bird
+  1: drone
